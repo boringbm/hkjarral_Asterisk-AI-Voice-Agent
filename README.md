@@ -2,6 +2,8 @@
 
 An open-source AI Voice Agent that integrates with Asterisk/FreePBX using the Asterisk REST Interface (ARI). It features a **production-ready, two-container architecture** with **Hybrid ARI** call control, **SessionStore** state management, ExternalMedia RTP integration for reliable real-time audio capture and file-based TTS playback for robust conversation handling.
 
+### Original repository: https://github.com/hkjarral/Asterisk-AI-Voice-Agent.git
+
 ## 🌟 Why Asterisk AI Voice Agent?
 
 This project is designed to be the most powerful, flexible, and easy-to-use open-source AI voice agent for Asterisk. Here’s what makes it different:
